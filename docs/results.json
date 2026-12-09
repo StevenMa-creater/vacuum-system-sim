@@ -1,0 +1,127 @@
+{
+  "design_basis": {
+    "V_L": 62.5,
+    "A_wall_m2": 1.5,
+    "q_1h": 3e-06,
+    "P_cross_Pa": 10.0
+  },
+  "baseline": {
+    "t_crossover_s": 77.0,
+    "t_to_1e-03_Pa_min": 1.3,
+    "t_to_1e-04_Pa_min": 3.1,
+    "t_to_1e-05_Pa_min": 31.0,
+    "P_at_1h_Pa": 5.1729021363335075e-06,
+    "P_at_4h_Pa": 1.2940178253492372e-06,
+    "S_eff_turbo_Ls": 870.0,
+    "W_spool": 0.461
+  },
+  "roughing_time_to_crossover_s": {
+    "DN16 (16 mm)": {
+      "20 m3/h": 220.3,
+      "40 m3/h": 167.3,
+      "80 m3/h": 140.9
+    },
+    "DN25 (24 mm)": {
+      "20 m3/h": 130.1,
+      "40 m3/h": 77.0,
+      "80 m3/h": 50.4
+    },
+    "DN40 (40 mm)": {
+      "20 m3/h": 109.6,
+      "40 m3/h": 56.4,
+      "80 m3/h": 29.8
+    }
+  },
+  "turbo_vs_outgassing": {
+    "700 L/s turbo": {
+      "t_to_1e-5_Pa_min": 47.1,
+      "P_at_4h_Pa": 1.9642682219106707e-06
+    },
+    "1200 L/s turbo": {
+      "t_to_1e-5_Pa_min": 31.0,
+      "P_at_4h_Pa": 1.2940178253492372e-06
+    },
+    "2000 L/s turbo": {
+      "t_to_1e-5_Pa_min": 22.0,
+      "P_at_4h_Pa": 9.186798995694147e-07
+    },
+    "1200 L/s turbo, outgassing /5 (clean+dry N2 vent)": {
+      "t_to_1e-5_Pa_min": 6.2,
+      "P_at_4h_Pa": 2.59722544121e-07
+    }
+  },
+  "foreline_check": {
+    "Q_at_crossover_Pa_m3s": 0.561,
+    "foreline_pressure_Pa": 98.5,
+    "turbo_max_foreline_Pa": 500.0,
+    "ok": true
+  },
+  "tpmc_tube_validation": {
+    "L/R=0.5": {
+      "TPMC": 0.8007,
+      "se": 0.0009,
+      "Clausing": 0.8013,
+      "err_pct": -0.08
+    },
+    "L/R=1": {
+      "TPMC": 0.6716,
+      "se": 0.0011,
+      "Clausing": 0.672,
+      "err_pct": -0.06
+    },
+    "L/R=2": {
+      "TPMC": 0.5133,
+      "se": 0.0011,
+      "Clausing": 0.5136,
+      "err_pct": -0.05
+    },
+    "L/R=4": {
+      "TPMC": 0.3564,
+      "se": 0.0011,
+      "Clausing": 0.3589,
+      "err_pct": -0.71
+    },
+    "L/R=10": {
+      "TPMC": 0.1911,
+      "se": 0.0009,
+      "Clausing": 0.1909,
+      "err_pct": 0.1
+    }
+  },
+  "pressure_map": {
+    "side port (wall x=0)": {
+      "wafer_mean_Pa": 3.4394841129646433e-06,
+      "wafer_max_min_pct": 4.43,
+      "wafer_physical_std_pct": 0.92,
+      "mc_noise_std_pct": 0.34,
+      "gauge_Pa": 3.4766101546207863e-06,
+      "gauge_over_wafer": 1.011,
+      "S_eff_TPMC_Ls": 867.0,
+      "mean_bounces": 136.0
+    },
+    "top port (lid centre)": {
+      "wafer_mean_Pa": 3.3876416784181583e-06,
+      "wafer_max_min_pct": 2.28,
+      "wafer_physical_std_pct": 0.33,
+      "mc_noise_std_pct": 0.35,
+      "gauge_Pa": 3.4362893941358453e-06,
+      "gauge_over_wafer": 1.014,
+      "S_eff_TPMC_Ls": 871.0,
+      "mean_bounces": 135.0
+    },
+    "alpha_eff": 0.235,
+    "S_eff_analytic_Ls": 870.0
+  },
+  "rate_of_rise": {
+    "tight chamber (outgassing only)": {
+      "leak_mbarls": 2.96e-09,
+      "tau_s": 120.0,
+      "verdict": "PASS"
+    },
+    "real leak 5e-7 mbar L/s": {
+      "leak_mbarls": 5e-07,
+      "tau_s": 120.0,
+      "verdict": "FAIL: real leak above spec"
+    }
+  }
+}
